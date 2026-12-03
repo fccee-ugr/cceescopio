@@ -1,0 +1,202 @@
+{
+"actualizado": 1796284647,
+"horas": 24,
+"bloques": [
+{
+"id": "espana",
+"titulo": "España",
+"noticias": [
+{
+"t": "Castilla-La Mancha bate su récord de empleo con 836.725 personas afiliadas y es la región que más baja el paro en noviembre en toda España",
+"fuente": "Gobierno de Castilla-La Mancha",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbTBhYkhNdHlkZmw5dTJweEgyQ0FXVlhuYzZJWlpKTFZ3Znkycy0yTTdCVTRxU1ZsVHNKQUNnaTUxQXdMV2xKSXdFZk5sWWZxbVpHUUVJTHd1eURkT3dBY25wTDJyZ3BkSExtMUwxT216SkF5b21ZRFNCVjhsSncxbnk2NWFOWmh4NFRWMEJBV2NRWHFseUZsVUd0YkFiU3Z3MUZHUkV3Q19Wd0VFRm92cGxRdWY2YkRpQlZETzFubDhRYV9aS3ZaejZUTWpQZ21KODltWGUzMjV3ZmVaSElmaTlIQkpvX3dO?oc=5",
+"ts": 1796218311,
+"medios": 12,
+"puntos": 12.92,
+"ind": [
+"tasa-de-paro"
+],
+"bolsa": false
+},
+{
+"t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex pone en juego su racha de subidas",
+"fuente": "Expansión",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnFxZi03SE1iNWZldzczVWJOaVg0cGxKR2EyQmhKc0F0R2w1MFE1LTJyQ0VuYWhBNlM3Zk50WXZkbVZWb0tEYWlRN2UzTWRmQkg2R2Jka3FKbWljbTVUZ24wMUduZW9UZFQ0T0U1TU5KY20yMUY4M0hTenpDMmppUG8teVYtek5IN2xB0gGLAUFVX3lxTFBiRHNNcS1Qc1FrTTZVQ1NCQzJvYll2czRUS0JnZGVhUVhRY2phanpiMU43ZVdMMHJuQl9aQ3U1ZmNCV0ZIQlpRNFNNVVZ5Yk1jWUgwVFQ3eTYwaW5oY0xGOElSSFVwbW5RTGFqbHpHSFVpZlhLSGdySktRNnpaT1dvNGZSNUlnMWVGNk0?oc=5",
+"ts": 1796281810,
+"medios": 4,
+"puntos": 12.86,
+"ind": [],
+"bolsa": true
+},
+{
+"t": "Muere Warren Buffet y deja una fortuna de casi 160.000 millones de dólares: así fue su vida y algunos de sus mantras",
+"fuente": "EL PAÍS",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYUVYd2hYbkRjdm5RUHBZWTVKR0pWdUg0RVg2WkRtcFMwN3Y2a25ueWxmTlpUemRiZkxpS0xBOGZmOWVQajVLRkJTY2RUdE9UNU02QUx2LTZYdXJpek9WVHRhVU43TEl4TzgxQWdPZUpfd05zMUQ4WEFqYXNoWUJTWHE0bDdMcm5XajJPdndVZmtJVks0WEZvbEQzUlFVS0VrbWRnOVhxMzFYdk9oUF9ySjlyUm5hR3p4RUhlOThjRkxKRlJnSUZ1UzJuaFF1aUhLamF6bVR6bUpBdUFvSUdOOHRadGktcUlkc2JnWQ?oc=5",
+"ts": 1796277300,
+"medios": 1,
+"puntos": 10.66,
+"ind": [
+"tipo-de-cambio-euro-dolar"
+],
+"bolsa": false
+},
+{
+"t": "Qué espera el Ibex 35 del nuevo Gobierno de España",
+"fuente": "Idealista",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWZNSmpuMjhzS3A0and1Y3hQUnhVS0FIbWxkdXlnRTc5MTdXNmw1M2lsWHN2RGxCTjhnb0M3TzhrdmNfcldOamxDbmhmUmNzbWRtaHRCNlRaM0lyakQta2dYQ1VhOEllOGZvWVRMOFI5Y2ZGcjRTZDhsTDlUSUsxbjNRV2ltYi1DS1pKRUxGYk9WbjZseExjRjVlUGNVUFlLaWRqd1lMeVRTbkVrX3pNMF9qMlFodUpXNFHSAb8BQVVfeXFMTnB4am5xSzN1T0RmbjFEWnBleWc1QkxwWnZyUTVGT0p0UGZjUXU3Qnk0cWstMTNQRnFpcUFMUmt5ajNwRWhYeVFpbHl2NU95X3IyRTh6U0NETkhvSlFTcmdnZHBjMTBPb3pmWmgzRmQ3a2NZLUVjRTkySHc2eXZDblZUWjRCUG5mdm1aZ2xpbVZMSFF6ZHlLbHg5TTRfZk56WUp4dzQwc3d2Qzd0djRUS2NrdFI1WFN6ejFNWU1zVzg?oc=5",
+"ts": 1796200217,
+"medios": 2,
+"puntos": 10.54,
+"ind": [],
+"bolsa": true
+},
+{
+"t": "Oliu propondrá a la junta del Sabadell continuar cuatro años más como presidente del banco",
+"fuente": "TradingView",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dW9zLThpSVNZRDlrVm01Tkx1Y0J2YnpsVkNLUTRsTzFYNWt1d1ZTMWZ0RmxSbmg0cWhFVEVhSndLX1RnS1dUQTVULVM0aUFFdHNTTUFHaHN3dVNwME82XzMxZmF2UQ?oc=5",
+"ts": 1796271840,
+"medios": 1,
+"puntos": 10.31,
+"ind": [],
+"bolsa": false
+}
+]
+},
+{
+"id": "europa",
+"titulo": "Europa",
+"noticias": [
+{
+"t": "El BCE comenzará la prueba piloto del euro digital en la segunda mitad de 2027",
+"fuente": "SWI swissinfo.ch",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSVc5T2NCS0dpSUNMd05wODNZVUs1dUFZT2c2YmxfRWtQSXBJZXVXRnA2S0VVLWo0VEVxcnZFbHVHVXdVZDFfN1RKMkNZR0pYaWVNS01xaHhETkV0aFk1R3pZVm1mTXloa0QtMXkyR19fMUVLdlF4Q0wxNHp4WTRvNUZQNHpPS0VkaVp0QUlJdUN5UGlTdkNneExOVnphc2NqMWRGVHNMOHlteUxucGxxY3VOb0t2NjVHVTd1c1J3?oc=5",
+"ts": 1796205438,
+"medios": 10,
+"puntos": 16.79,
+"ind": [
+"euribor-a-3-meses"
+],
+"bolsa": false
+},
+{
+"t": "Senado otorgará la Medalla Belisario Domínguez a Marcela Lagarde por su lucha por los derechos de las mujeres",
+"fuente": "Infobae",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbU9tNUdpeFlWVGg0aVEwN0tVRUViem1nWkZlWU80SnVKdEZxTTIxMGhZU2Z5aVdmRGRkLXFCRGs4cTBNczVnV24walFveXZDUDNzbFVjWVJNUXY2QUVmSlA1ZDlLTkxKRy1Dd0dMQWNKcUZpMjg5eHh2WHpPRjhsZi1TUEEzb3RiTUI4cTVkVGNUR0ZxNVEtWlRoa3FfOUhOS2VfZURpUHhKa2JTX2lveWZpamtHdDlJbDVPckliMEJ2SjNfbXlZTERYR2U3cE52ZnVnTGhuaTBGbk5Ob1BidkZyUU5qdFnSAYICQVVfeXFMUFdWVTZkdFlUQ0xEU1JlSDAwSVJ5VEprazlISjItLTA0NkRHc1ZYaktlUzBnZXI5QlU3YVVEem5JOEs1Mk9ySFFrZi1rYzQtbDVrU2Q1U2paZzFSclp6MmZ0dHYxSndwb0k0clZ0TWdFS0xDcEp5YkdaYW1iUUh4Qi1vSUF0X3FMN1RYa0prZmRBQlQ0WWV4MGdlempqRThMNm1ZUUR3U09XOGVocTlxNV9RVnRUNS1PYmRaSGQ1UnJGZ0VzOWNyOHYyRkhKYkoyS3Z1WDVqdDV2UlFLSDBJd2xfX1dkT0tPSUk3V2hGR3ItSllWMVg1YjlWQmhVVEJlU0xn?oc=5",
+"ts": 1796263920,
+"medios": 18,
+"puntos": 14.46,
+"ind": [
+"euribor-a-3-meses"
+],
+"bolsa": false
+},
+{
+"t": "El BCE, partidario de subir tipos, según el economista jefe",
+"fuente": "Expansión",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzctWDBQb1FublpRQjMtZzhnYVNSbk1oU2hBb1B2Y0tRSGtnSEFqN2pXU09nc0JCd2VmQUZsN3hPVXRoVzA0M0hycEsxOHlVdkFNRjl5Rm03QTdXOURCdmFVZWpUb2E4TUJKR2E5ZV94ekJ4WDdCZVkzNVpBNGN1bnpjNmk2SnhaOE9Ib2lkaG9sVW82bkQxNtIBmAFBVV95cUxNYzctWDBQb1FublpRQjMtZzhnYVNSbk1oU2hBb1B2Y0tRSGtnSEFqN2pXU09nc0JCd2VmQUZsN3hPVXRoVzA0M0hycEsxOHlVdkFNRjl5Rm03QTdXOURCdmFVZWpUb2E4TUJKR2E5ZV94ekJ4WDdCZVkzNVpBNGN1bnpjNmk2SnhaOE9Ib2lkaG9sVW82bkQxNg?oc=5",
+"ts": 1796257157,
+"medios": 6,
+"puntos": 10.39,
+"ind": [
+"euribor-a-3-meses"
+],
+"bolsa": false
+},
+{
+"t": "Filosa se pone al frente de los fabricantes de coches europeos en pleno reajuste del sector",
+"fuente": "La Vanguardia",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckREeUtyWF9pZVYwSmk3RlpNc2MyMUowZzNIQVUzZEZ4WFRlQ0x0X3M0eE1EVWVHVmpCNDQycHBMZkZBNTJTbDRTUGU2SEhueTBKd09pdGtIaDN4V1IwTm1TT04tOXpZYkJCNUlUTFRId1JsMUdVNFlkYXpsZnNucW1kOEFXaHA5dWUtSGtUbzJfczRFU0dsV2Z5UjBwMzBaeG0xMlB4STh6VHZhdFZvWkppRjRzUm9ObUxRZG5PLUhScTR6NHNPNdIBzgFBVV95cUxPNXBtVS0wRHFjODR1WjBWTV9ZbzRQcmRjWm41cnRRSEZldTkyTWpidHVmN1hPR1hjRXAyY0RmTGpqWUxVRzRJUVdhekJla2tTeTNuZFVZQzRIek9FeUJHSGtjVWV5Yjl6b213ZnNSaTQzcDNEZnctRlRHM2tQOVV5Ny1jNk9xS1c3Zmo3Q1l6Y3NrRFN1RHdKQlBCcjhkaFJNS2EtbkR2dWFGZGE0bkp0WFRuTklvaUFTNjVVRkkycFphTGJaRDVwTzViZGxJUQ?oc=5",
+"ts": 1796226268,
+"medios": 1,
+"puntos": 8.8,
+"ind": [],
+"bolsa": false
+},
+{
+"t": "La tasa de paro de la eurozona sube una décima en octubre, hasta el 6,6%",
+"fuente": "Bolsamania",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDBMYWhGa3FiTDJHc1RBMG5RTm1faTlVY3YyRVlqUWRSaGRFaE5keUphWk5TZ3JDNk81b1BabjI4ZjJqekxqZmlHczFzSFVmX01rSWlKTE05V1pXN2ZicFBjaWJzOTNGMUZtaUlRWnQtc1c5R3phSXFZRWlMeWx2Ql83VmxZWGx1QUxIem5QNTNpWVXSAZgBQVVfeXFMUENNVEhSSVN2SVZOMFIyTlYyUnYzMUUxVHRYU21UZEtMbDFQbWYwSXhkSWJ6TWdQdzlrMlFlQVl2MFR6bnM4WmZmVzZlNUM4WTEyTEFJY0xiWDUzZ0FxcE84TmdqLXJjRlh4ME9qVzdBM1lmMVlwcHhEbGEtNE5LWFp2dkx2NlNMN3JIUjBJZU1Sd3JjNi16Wkc?oc=5",
+"ts": 1796206800,
+"medios": 4,
+"puntos": 8.8,
+"ind": [
+"tasa-de-paro"
+],
+"bolsa": false
+}
+]
+},
+{
+"id": "mundo",
+"titulo": "Mundo",
+"noticias": [
+{
+"t": "El abogado de Nvidia contradice a Jensen Huang y revela que la supuesta espía china le pidió ser contratada",
+"fuente": "RTVE.es",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXNpNl9SbzBTZTZpaWZJRzJ6QjZTaWNVak9tamhkLUJtSk9WSXgzdUFub2pWNmwtdXVsRjNwdHJucXo0a2tFY2l0czRmbTBfN3pDM0hBNmNRbVU2T3l1NDFiNzVzN010OVlHVnBkRWRCcmU5UEhuZGxwcDhJY2V2WG1IRGNhWTFjUFZsTWkzLVZ5bTVQemc?oc=5",
+"ts": 1796268864,
+"medios": 19,
+"puntos": 20.63,
+"ind": [],
+"bolsa": false
+},
+{
+"t": "Precio del dólar HOY miércoles 2 de diciembre de 2026: Peso mexicano hila dos días de ganancias ante menor ner",
+"fuente": "Milenio",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGxqUkl0S21vWEY1cllOSW90TXp1T2pTTnVjcXlXMTQxWURTWEw2c3Z2NmotbzQwOFA0dE5aNG9kSjQ3TGhSenp5TTBnSTJkczlTZWl4YXg1VzEwU1licndfQnpyRUY1aUxMUHdUSVJQMGFfTjl4dG9hUG9nbHdEWlFpWGEtem9wZnV0ZDRuOEdTNThqZmVJaWRqVzRyNDjSAZ8BQVVfeXFMTWZCMnFrN0FubHprU2Z2eDYxbEdnTUkwcGNmOXZpeXBDQTRKR3Vac0tDWDJUbDdLWnJjRXgtTU9iSzRQT2dCMDExUDZ2VTNXeDVnQkFBVjhGaUZKOVRZVEVCcGhySE9aSktxMmxObnNfS3hXMW1aT2NHSkEycVptZGNmT2IyaUN1Y1BqY0FBenBBODcyMkhZbExBWUVFdXRB?oc=5",
+"ts": 1796246793,
+"medios": 5,
+"puntos": 14.42,
+"ind": [
+"tipo-de-cambio-euro-dolar"
+],
+"bolsa": false
+},
+{
+"t": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
+"fuente": "EL PAÍS",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWhZNUp1TVg1TWxMMjlZd084MXEzaFYyTlNZNjJVQlV0NTN3TjNpM001NHp3UWdKNkUwOXVtYjUzY1VkYUVfSG40R0NjZ0pfMUQ4d3doNnZIcENrOXd1X04xSEtxS2V4RFhHRVpkR3JHMExLSmVKNV82SE9RdXVUM0d0RnpRQy1fdmNBUjlWOUtSLThWalVBWUF5QzdFSjg3Y0UxS3lQQVRuMHc4STNRN25pQzZBajBWWkJ5a2JpR29QcGZYMHQ1bmdjV3gxcnZwak5Da2JrUTc5ZEVqMzFnbVVNV1FsZTNPM09ZWdIBgAJBVV95cUxQTUdOVkplWWVEcTRISFY5N25wU1c3N0s0MU1Wb2FLMFhUUTQxV0w5U2tvOHE3WGprRTlWYjNGOW9BM2JDNENxUG1zRVRweEsyM2JVbG12WUc2d081eGItUmpscU8xRlhwT29pcDdWS2d0dTZpcVNSaFQyampISHpfME55bmRYNVVGYzd0UXVVSnBNdDZWblVyMkc0TzVwdHFrbjFLcGJwbzN4TkpiNDZlNWlCMW5BT2tQSy1JOG1TY3BrLVZhNXlKYVNOSGZEcTFNOUdNM25nN05NXzJvSDV5NmlCNkphWDcwdUNTa3F0SXd3ZkFUSTJvSFItN2hJUnBQ?oc=5",
+"ts": 1796273029,
+"medios": 1,
+"puntos": 10.46,
+"ind": [],
+"bolsa": false
+},
+{
+"t": "A&G pide gestión activa en 2027 ante el riesgo de concentración en el S&P 500",
+"fuente": "Finect",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU0N1cklFanVqdlJoR1pjOUQwSFVuQTZIdTdNWjVfMk5KVC1fb2J3SThVQVNXN2pLeTNlSE9nNXNsMTMxc0w1MUZfTTMwd0pzQmtqVl9aU2ZSXzBxcnpEWmEzQzRDX1RzVVpZblY2STlLaGl6TlpWVzkwMmNIWGZfVEJoNFNsREF4S19tUGlIV1ljcDVDMUNYWUszcWtQemh6NElWVWN3X3RkZzJoNlZtNHNEWFRQMkdyTHdIV1Fpc243U1NNNk5vZA?oc=5",
+"ts": 1796284096,
+"medios": 1,
+"puntos": 9.27,
+"ind": [],
+"bolsa": true
+},
+{
+"t": "Estados Unidos llamó a actualizar los sistemas de ciberseguridad frente a la futura amenaza de la computación cuántica",
+"fuente": "Infobae",
+"url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNekxEVUxiRDU0Y2xHSE9wbUNmOTVkeURlRnJ1dWtzOUpreXVEenVpRl9WTTBtSzRBTzdQSDNnR2lPV3lUaEFUYTZkaFRUNDAtbFhLRExZS0J2XzBtZzV5TWVNNmE3Qjdoa1k0Umk3bW5WWjFOTFdmajJLTDV1Nm5EOGN1S3BfZmdKNThPTkYwVVFQbzNtT2NMdlJoYXoybGI1cXo1MFBUM2Q1NjJlbE56b0VvNXRtTzg5QnVnZnpSYTB0LVZmTFdRdWthT2kwRk50dVN4ZmtwZFdPQUlvLVJoYjJLbVFBemVDdkJsWFlBa1dTUmFqN3haQS11eFZlUdIBmAJBVV95cUxOc2ZxbXdFVFh5UmFBMkRmVkRGdzQteWFQN2diV1luTmwyNXBFVDdQN0Q0MF9zci04MUt6VWMyekh5aThHV1JnOE9FOVFxX3ZWQUsxXzBjNV91WXlxNVc4emRieWlvb01OQThVTGJ0dUFYWkQxc3dGajljTUVNS29fOWlJd01HeTA5MjJjeVdPN1lhTGhwYWV2bXp6OHppd05tWGpNR3dlaVdaVl9Cb2w3YVF5czhqVHFvUng3RG9mRVJZeDRsTlJETU1FamJ4dlRDVFVfZ0NTdkxBc1NoN0pJMHV6S3o5TnlVdGtPNy1vUW1BYndrRGhic2lKZ3UxdEtiMEpsNk9XUjZZTEV0U1JTZEZYUUxIYVkw?oc=5",
+"ts": 1796239200,
+"medios": 1,
+"puntos": 8.9,
+"ind": [],
+"bolsa": false
+}
+]
+}
+],
+"indicadores": {
+"tasa-de-paro": {
+"nombre": "Tasa de paro",
+"pagina": "empleo"
+},
+"tipo-de-cambio-euro-dolar": {
+"nombre": "Tipo de cambio euro / dólar",
+"pagina": "publico"
+},
+"euribor-a-3-meses": {
+"nombre": "Euríbor a 3 meses",
+"pagina": "publico"
+}
+}
+}
